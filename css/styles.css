@@ -124,6 +124,9 @@ textarea:focus-visible {
 .cartoes {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: 20px;
   /* A COMPLETAR: organização, alinhamento e espaçamento conforme o enunciado. */
 }
 .cartao {
