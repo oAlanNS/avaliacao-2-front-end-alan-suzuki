@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Solicitação de ambientes</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <header class="cabecalho pagina">
+      <p class="marca">AMBIENTES / APLICAÇÕES</p>
+      <p class="etiqueta">Do planejamento à publicação</p>
+      <h1>Um ambiente para <span class="titulo-destaque">cada etapa.</span></h1>
+      <p class="introducao">
+        Conheça os modos de trabalho e solicite o ambiente adequado para sua
+        aplicação.
+      </p>
+    </header>
+    <main class="pagina">
+      <section class="secao" aria-labelledby="titulo-modos">
+        <div class="painel">
+          <h2 id="titulo-modos">Conheça os modos</h2>
+          <p>Selecione um modo para visualizar sua finalidade.</p>
+          <div class="modos" aria-label="Modos disponíveis">
+            <button
+              type="button"
+              class="botao-modo ativo"
+              id="modo-desenvolvimento"
+            >
+              Desenvolvimento
+            </button>
+            <button type="button" class="botao-modo" id="modo-producao">
+              Produção
+            </button>
+          </div>
+          <p id="mensagem-modo" class="mensagem-modo" aria-live="polite">
+            Desenvolvimento: experimente e teste alterações antes de publicar.
+          </p>
+          <img
+            id="imagem-modo"
+            class="imagem-modo"
+            src="img/desenvolvimento.svg"
+            width="720"
+            height="230"
+            alt="Ilustração de uma estação de desenvolvimento com editor de código."
+          />
+        </div>
+      </section>
+      <section class="secao" aria-labelledby="titulo-etapas">
+        <h2 id="titulo-etapas">Uma etapa de cada vez</h2>
+        <p class="apoio">
+          Organize os ambientes conforme o momento da aplicação.
+        </p>
+        <div class="cartoes">
+          <article class="cartao">
+            <p class="numero">01 / CRIAR</p>
+            <h3>Desenvolvimento</h3>
+            <p>
+              Implemente funcionalidades e teste suas ideias em um ambiente de
+              trabalho.
+            </p>
+          </article>
+          <article class="cartao">
+            <p class="numero">02 / CONFERIR</p>
+            <h3>Homologação</h3>
+            <p>
+              Confira o comportamento da aplicação antes da publicação. Este é o
+              espaço para revisar os resultados e preparar uma entrega
+              consistente.
+            </p>
+          </article>
+          <article class="cartao">
+            <p class="numero">03 / PUBLICAR</p>
+            <h3>Produção</h3>
+            <p>Disponibilize a versão aprovada para os usuários.</p>
+          </article>
+        </div>
+      </section>
+      <section class="secao" aria-labelledby="titulo-solicitacao">
+        <div class="painel">
+          <h2 id="titulo-solicitacao">Solicite seu ambiente</h2>
+          <p class="apoio">
+            Os cinco primeiros campos são obrigatórios. A descrição é opcional.
+          </p>
+          <!-- A COMPLETAR: construir o formulário com os seis campos e o botão de envio. -->
+          <!-- Os estilos .formulario, .campo e .enviar já estão disponíveis no CSS. -->
+
+        </div>
+      </section>
+    </main>
+    <footer class="rodape pagina">
+      Projeto didático de Programação Front-end I
+    </footer>
+  </body>
+</html>

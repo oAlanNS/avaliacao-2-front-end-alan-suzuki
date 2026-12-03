@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 230" role="img" aria-labelledby="titulo"><title id="titulo">Servidores de produção</title><rect width="720" height="230" rx="16" fill="#e9f6f0"/><circle cx="95" cy="74" r="35" fill="#d0eddf"/><circle cx="622" cy="166" r="47" fill="#d0eddf"/><g fill="#172840">
+      <rect x="215" y="40" width="125" height="150" rx="12"/>
+      <rect x="380" y="40" width="125" height="150" rx="12"/></g>
+      <g fill="#e7f1ff"><rect x="230" y="60" width="95" height="28" rx="5"/><rect x="230" y="102" width="95" height="28" rx="5"/><rect x="230" y="144" width="95" height="28" rx="5"/>
+      <rect x="395" y="60" width="95" height="28" rx="5"/><rect x="395" y="102" width="95" height="28" rx="5"/><rect x="395" y="144" width="95" height="28" rx="5"/></g>
+      <g fill="#15805c"><circle cx="309" cy="74" r="5"/><circle cx="309" cy="116" r="5"/><circle cx="309" cy="158" r="5"/><circle cx="474" cy="74" r="5"/><circle cx="474" cy="116" r="5"/><circle cx="474" cy="158" r="5"/></g></svg>
