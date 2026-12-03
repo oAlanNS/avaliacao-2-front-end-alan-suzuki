@@ -20,13 +20,13 @@ function alterarModo(modo) {
     botaoSelecionado = botaoDesenvolvimento;
     caminhoImagem = "img/desenvolvimento.svg";
     textoAlternativo =
-      "Ilustração de uma estação de desenvolvimento com editor de código.";
+      "Texto alternativo do desenvolvimento";
   } else {
     texto = "Produção: disponibilize a versão aprovada para os usuários.";
     botaoSelecionado = botaoProducao;
     caminhoImagem = "img/producao.svg";
     textoAlternativo =
-      "Ilustração de uma aplicação em produção disponível para os usuários.";
+      "Texto alternativo da produção";
   }
 
   mensagem.textContent = texto;
