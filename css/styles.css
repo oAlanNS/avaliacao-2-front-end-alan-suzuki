@@ -45,7 +45,7 @@ h1 {
   font-size: clamp(30px, 4vw, 46px);
   line-height: 1.15;
 }
-.titulo-destque {
+.titulo-destaque {
   color: var(--azul);
   font-weight: 800;
 }
